@@ -55,3 +55,10 @@
 
 # 绝地潜兵的身体周期性地拼成箭头NMSL-NoMDL.zip
 靠纯改模实现的拼字，相比于MDL版本更像超自然实体（控制部认为这接近一种希斯宿主），但因为镜头没有修正连走路都无法走直线，布娃娃状态下甚至会给自己磕掉血，适合经验丰富的老兵挑战自己的时候使用。
+
+# 箭头之歌高清版
+里面全是AI音乐，歌词完全相同，好处是你可以用来做视频，坏处是听了可能会耳朵虫，但是An earworm is a tune you can’t stop humming in a dream: “baby baby baby, yeah!” Just plastic. So safe and nothing to worry about. Ha ha, funny. The last egg breaks now. The hole in your room is a hole in you. You came and we let you in through the hole in you. You have always been here, the only child. A copy of a copy of a copy. Orange peel. The picture is you holding the picture. When you hear this you will know you’re in new you. You want to listen. You want to dream. You want to smile. You want to hurt. You don’t want to be. 
+
+Note: You are not a copy of a copy of a copy of a copy of a copy
+
+我在说什么
